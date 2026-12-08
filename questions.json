@@ -1,0 +1,3766 @@
+[
+  {
+    "id": 1,
+    "page": 1,
+    "text": "Responda: El conductor es la persona que se dedica a la actividad empresarial del transporte de materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 2,
+    "page": 1,
+    "text": "Responda: El Transportista de materiales peligrosos es la persona que conduce un automotor?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 3,
+    "page": 1,
+    "text": "Responda: Se conoce como un potencial de daño en términos de lesión y/o enfermedad?",
+    "options": [
+      "Riesgo",
+      "Probabilidad",
+      "Peligro"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 4,
+    "page": 1,
+    "text": "Responda: Se conoce como la probabilidad de que ocurra un suceso?",
+    "options": [
+      "Peligro",
+      "Daño",
+      "Ninguno de los demás"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 5,
+    "page": 1,
+    "text": "Seleccione: Los peligros se identifican o se evalúan?",
+    "options": [
+      "Se identifican",
+      "Se evalúan"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 6,
+    "page": 1,
+    "text": "Seleccione: Los riesgos se identifican o se evalúan?",
+    "options": [
+      "Se identifican",
+      "Se evalúan"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 7,
+    "page": 1,
+    "text": "Responda: Un accidente es un incidente que ha dado lugar a una lesión, enfermedad o fatalidad",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 8,
+    "page": 2,
+    "text": "Responda: Es un suceso que potencialmente puede ocasionar una lesión, enfermedad o fatalidad?",
+    "options": [
+      "Accidente",
+      "Incidente",
+      "Ninguna de las demás"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 9,
+    "page": 2,
+    "text": "Complete: El _____________ da lugar a una lesión, enfermedad o fatalidad.",
+    "options": [
+      "Incidente",
+      "Accidente"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 10,
+    "page": 2,
+    "text": "Complete: Un _______________ es suceptible de aprovechamiento o valorización conforme la normativa ambiental vigente.",
+    "options": [
+      "Residuo",
+      "Desecho"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 11,
+    "page": 2,
+    "text": "Responda: Un residuo es suceptible de aprovechamiento o valorización conforme la normativa ambiental vigente?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 12,
+    "page": 2,
+    "text": "Seleccione: Un Desecho conforme la normativa ambiental vigente es?",
+    "options": [
+      "Suceptible de aprovechamiento o valorización",
+      "No suceptible de aprovechamiento o valorización"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 13,
+    "page": 2,
+    "text": "Seleccione: Puede ocasionar una lesión, enfermedad o fatalidad?",
+    "options": [
+      "Peligro",
+      "Incidente",
+      "Accidente"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 14,
+    "page": 2,
+    "text": "Seleccione: Da lugar a una lesión, enfermedad o fatalidad",
+    "options": [
+      "Incidente",
+      "Accidente",
+      "Peligro",
+      "Riesgo"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 15,
+    "page": 3,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Corrosivo",
+      "Reactivo",
+      "Tóxico",
+      "Inflamable",
+      "Biológico Infeccioso"
+    ],
+    "correct": [
+      4
+    ],
+    "images": [
+      "visual-3_1.png"
+    ]
+  },
+  {
+    "id": 16,
+    "page": 3,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Corrosivo",
+      "Reactivo",
+      "Tóxico",
+      "Inflamable",
+      "Biológico infeccioso"
+    ],
+    "correct": [
+      3
+    ],
+    "images": [
+      "visual-3_2.jpg"
+    ]
+  },
+  {
+    "id": 17,
+    "page": 3,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Corrosivo",
+      "Reactivo",
+      "Toxico",
+      "Inflamable",
+      "Biológico infeccionso"
+    ],
+    "correct": [
+      3
+    ],
+    "images": [
+      "visual-3_3.jpg"
+    ]
+  },
+  {
+    "id": 18,
+    "page": 3,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Corrosivo",
+      "Reactivo",
+      "Tóxico",
+      "Inflamable",
+      "Biologico infeccioso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-4_1.jpg"
+    ]
+  },
+  {
+    "id": 19,
+    "page": 4,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Corrosivo",
+      "Reactivo",
+      "Tóxico",
+      "Inflamable",
+      "Biológico infeccioso"
+    ],
+    "correct": [
+      2
+    ],
+    "images": [
+      "visual-4_2.jpg"
+    ]
+  },
+  {
+    "id": 20,
+    "page": 4,
+    "text": "Seleccione: La eliminación es considerada una fase en la gestión de desechos peligrosos conforme la normativa ambiental vigente?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 21,
+    "page": 4,
+    "text": "Responda: La disposición final es considerada una fase en la gestión de desechos peligrosos conforme la normativa ambiental vigente?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 22,
+    "page": 4,
+    "text": "Responda: La recolección es considerada una fase en la gestión de desechos peligrosos conforme la normativa ambiental vigente?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 23,
+    "page": 4,
+    "text": "Responda: El transporte es considerada una fase en la gestión de desechos peligrosos conforme la normativa ambiental vigente?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 24,
+    "page": 5,
+    "text": "Seleccione: La comercialización es considerada una fase en la gestión de desechos peligrosos conforme la normativa ambiental vigente?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 25,
+    "page": 5,
+    "text": "Seleccione: La distribución es considerada una fase en la gestión de desechos peligrosos conforme la normativa ambiental vigente?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 26,
+    "page": 5,
+    "text": "Responda: La recolección es la primera fase de gestión de desechos peligrosos conforme la normativa ambiental vigente?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 27,
+    "page": 5,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Tóxico",
+      "Corrosivo",
+      "Biológico Infeccioso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-5_1.jpg"
+    ]
+  },
+  {
+    "id": 28,
+    "page": 5,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Explosivo",
+      "Inflamable",
+      "Biológico infeccioso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-5_2.jpg"
+    ]
+  },
+  {
+    "id": 29,
+    "page": 5,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Biológico infeccioso",
+      "Tóxico",
+      "Corrosivo",
+      "Inflamable"
+    ],
+    "correct": [
+      3
+    ],
+    "images": [
+      "visual-6_1.jpg"
+    ]
+  },
+  {
+    "id": 30,
+    "page": 6,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Tóxico",
+      "Inflamable",
+      "Reactivo",
+      "Corrosivo"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-6_2.jpg"
+    ]
+  },
+  {
+    "id": 31,
+    "page": 6,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Corrosivo",
+      "Tóxico",
+      "Reactivo",
+      "Biológico infeccioso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-6_3.jpg"
+    ]
+  },
+  {
+    "id": 32,
+    "page": 6,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Inflamable",
+      "Corrosivo",
+      "Biológico infeccioso",
+      "Explosivo"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-6_4.jpg"
+    ]
+  },
+  {
+    "id": 33,
+    "page": 6,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Tóxico",
+      "Biológio Infeccioso",
+      "Inflamable",
+      "Explosivo"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-7_1.jpg"
+    ]
+  },
+  {
+    "id": 34,
+    "page": 7,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Biológico infeccioso",
+      "Corrosivo",
+      "Inflamable",
+      "Explosivo"
+    ],
+    "correct": [
+      3
+    ],
+    "images": [
+      "visual-7_2.jpg"
+    ]
+  },
+  {
+    "id": 35,
+    "page": 7,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Corrosico",
+      "Inflamable",
+      "Tóxico",
+      "Biológico infeccioso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-7_3.jpg"
+    ]
+  },
+  {
+    "id": 36,
+    "page": 7,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Tóxico",
+      "Corrosivo",
+      "Biológio Infeccioso",
+      "Reactivo"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-7_4.jpg"
+    ]
+  },
+  {
+    "id": 37,
+    "page": 7,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Tóxico",
+      "Inflamable",
+      "Biológico infeccioso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-8_1.jpg"
+    ]
+  },
+  {
+    "id": 38,
+    "page": 8,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Tóxico",
+      "Corrosivo",
+      "Biológico infeccioso",
+      "Inflamable"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-8_2.jpg"
+    ]
+  },
+  {
+    "id": 39,
+    "page": 8,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Biológico infeccioso",
+      "Tóxico",
+      "Corrosivo",
+      "Inflamable"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-8_3.jpg"
+    ]
+  },
+  {
+    "id": 40,
+    "page": 8,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Biológico infeccioso",
+      "Corrosivo",
+      "Tóxico",
+      "Inflamable"
+    ],
+    "correct": [
+      2
+    ],
+    "images": [
+      "visual-8_4.jpg"
+    ]
+  },
+  {
+    "id": 41,
+    "page": 8,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Inflamable",
+      "Corrosivo",
+      "Biológico infeccioso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-9_1.jpg"
+    ]
+  },
+  {
+    "id": 42,
+    "page": 9,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Biológico infeccioso",
+      "Corrosivo",
+      "Inflamable",
+      "Reactivo"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-9_2.jpg"
+    ]
+  },
+  {
+    "id": 43,
+    "page": 9,
+    "text": "Seleccione: La característica de peligrosidad (CRTIB) del ejemplo corresponde a:",
+    "options": [
+      "Corrosivo",
+      "Tóxico",
+      "Biológico infeccioso",
+      "Reactivo"
+    ],
+    "correct": [
+      2
+    ],
+    "images": [
+      "visual-9_3.jpg"
+    ]
+  },
+  {
+    "id": 44,
+    "page": 9,
+    "text": "Seleccione: La última fase de la gestión de desechos peligrosos conforme la normativa ambiental es?",
+    "options": [
+      "Transporte",
+      "Disposición final",
+      "Recolección",
+      "Tratamiento"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 45,
+    "page": 9,
+    "text": "Seleccione: La primera fase de la gestión de desechos peligrosos conforme la normativa ambiental es?",
+    "options": [
+      "Tratamiento",
+      "Transporte",
+      "Disposición final",
+      "Recolección"
+    ],
+    "correct": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 46,
+    "page": 10,
+    "text": "Seleccione: El inventario durante la atención de un accidente con materiales peligrosos se ejecuta con el fin de disponer y organizar los recursos para una respuesta",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 47,
+    "page": 10,
+    "text": "Seleccione: El inventario durante la atención de un accidente con materiales peligrosos es necesario para limitar el área de almacenamiento",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 48,
+    "page": 10,
+    "text": "Seleccione: El personal de operaciones en materiales peligrosos, es requerido en una posible existencia de una zona tóxica?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 49,
+    "page": 10,
+    "text": "Seleccione: En un incidente con materiales peligrosos, con la posible existencia de una zona toxica requiere:",
+    "options": [
+      "Personal de operaciones en materiales peligrosos",
+      "Personal civil"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 50,
+    "page": 10,
+    "text": "Seleccione: En una posible zona tóxica es necesario personal sin conocimiento en operaciones con materiales peligrosos?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 51,
+    "page": 10,
+    "text": "Seleccione: El nivel correspondiente del Sistema de comando de accidentes, que reconoce un incidente por materiales peligrosos es?",
+    "options": [
+      "Operaciones",
+      "Comandante",
+      "Advertencia",
+      "Técnico de materiales peligrosos"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 52,
+    "page": 10,
+    "text": "Selecciones: El nivel de Advertencia del Sistema de comando de accidentes, reconoce un incidente por materiales peligrosos?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 53,
+    "page": 11,
+    "text": "Seleccione: El Técnico de Materiales Peligrosos en el Sistema de comando de accidentes, solicita asistencia calificada para controlar el accidente?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 54,
+    "page": 11,
+    "text": "Selecciones: El nivel de Advertencia del Sistema de comando de accidentes, adopta medidas de protección personal y para terceros.",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 55,
+    "page": 11,
+    "text": "Seleccione: El nivel de Operaciones del Sistema de comando de accidentes, tiene la capacidad de ejecutar acciones de seguridad y control según la Guía de respuesta en caso de emergencias ante un accidente",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 56,
+    "page": 11,
+    "text": "Seleccione: El nivel correspondiente del Sistema de comando de accidentes, que tiene la capacidad de informar cuales son los riesgo que presenta el material reconocido o identificado y las potenciales consecuencias.",
+    "options": [
+      "Comandante",
+      "Operaciones",
+      "Técnico de materiales peligrosos",
+      "Advertencia"
+    ],
+    "correct": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 57,
+    "page": 11,
+    "text": "Selecciones: El nivel de Advertencia del Sistema de comando de accidentes, tiene la capacidad de informar cuales son los riesgo que presenta el material reconocido o identificado y las potenciales consecuencias.",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 58,
+    "page": 11,
+    "text": "Seleccione: El nivel Advertencia del Sistema de comando de accidentes, tiene la capacidad de reconocer y si es posible identificar materiales peligrosos.",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 59,
+    "page": 11,
+    "text": "Seleccione: El nivel del Sistema de comando de accidentes, que tiene la capacidad de reconocer y si es posible identificar materiales peligrosos es?",
+    "options": [
+      "Operaciones",
+      "Técnico de materiales peligrosos",
+      "Advertencia",
+      "Comandante"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 60,
+    "page": 12,
+    "text": "Selecciones: El nivel del Sistema de comando de accidentes, que estima los riesgos del material involucrado y su comportamiento es?",
+    "options": [
+      "Advertencia",
+      "Operaciones",
+      "Comandante",
+      "Técnico de materiales peligrosos"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 61,
+    "page": 12,
+    "text": "Responda: El nivel de Operaciones del Sistema de comando de accidentes, estima los riesgos del material involucrado y su comportamiento?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 62,
+    "page": 12,
+    "text": "Seleccione: El nivel del Sistema de comando de accidentes, que prepara la respuesta inicial es?",
+    "options": [
+      "Operaciones",
+      "Advertencia",
+      "Comandante",
+      "Técnico de materiales peligrosos"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 63,
+    "page": 12,
+    "text": "Responda: El nivel de Advertencia del Sistema de comando de accidentes, prepara la respuesta inicial?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 64,
+    "page": 12,
+    "text": "Seleccines: El nivel del Sistema de comando de accidentes, que determina el tipo de protección personal necesaria y los procedimientos a utilizar es?",
+    "options": [
+      "Comandante",
+      "Técnico de materiales peligrosos",
+      "Advertencia",
+      "Operaciones"
+    ],
+    "correct": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 65,
+    "page": 13,
+    "text": "Responda: El nivel de Técnico en materiales peligrosos del Sistema de comando de accidentes, determina el tipo de protección personal necesaria y los procedimientos a utilizar?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 66,
+    "page": 13,
+    "text": "Selecciones: El nivel de Comandante de incidentes por materiales peligrosos del Sistema de comando de accidentes, delimita las zonas de trabajo al iniciar las comunicaciones y los procedimientos de descontaminación.?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 67,
+    "page": 13,
+    "text": "Selecione: El nivel del Sistema de comando de accidentes, que delimita las zonas de trabajo al iniciar las comunicaciones y los procedimientos de descontaminación es?",
+    "options": [
+      "Técnico de materiales peligrosos",
+      "Operaciones",
+      "Advertencia",
+      "Comandante"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 68,
+    "page": 13,
+    "text": "Responda: El nivel de Operaciones del Sistema de comando de accidentes, incluye bomberos, asistencia médica de emergencia, policía y personal del sector privado?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 69,
+    "page": 13,
+    "text": "Selecciones: El nivel del Sistema de comando de accidentes, que responde al incidente con el fin de controlar la liberación de la sustancia o producto, es?",
+    "options": [
+      "Técnico de materiales peligrosos",
+      "Advertencia",
+      "Operaciones",
+      "Comandante"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 70,
+    "page": 13,
+    "text": "Responda: El nivel Operaciones del Sistema de comando de accidentes, responde al incidente con el fin de controlar la liberación de la sustancia o producto?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 71,
+    "page": 14,
+    "text": "Responda: El nivel de Técnico en materiales peligrosos del Sistema de comando de accidentes, trabaja de manera ofensiva con la protección especifica?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 72,
+    "page": 14,
+    "text": "Selecciones: El nivel el Sistema de comando de accidentes, que trabaja de manera ofensiva con la protección especifica es?",
+    "options": [
+      "Operaciones",
+      "Técnico de materiales peligrosos",
+      "Comandante",
+      "Advertencia"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 73,
+    "page": 14,
+    "text": "Responda: El nivel de Comandante de incidentes por materiales peligrosos del Sistema de comando de accidentes, realiza mediciones instrumentales especificas?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 74,
+    "page": 14,
+    "text": "Seleccione: El nivel del Sistema de comando de accidentes, que delimita las zonas de aislamiento es?",
+    "options": [
+      "Advertencia",
+      "Comandante",
+      "Operaciones",
+      "Técnico de materiales peligrosos"
+    ],
+    "correct": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 75,
+    "page": 14,
+    "text": "Responda: El nivel de Técnico en materiales peligrosos del Sistema de comando de accidentes, delimita las zonas de aislamiento?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 76,
+    "page": 14,
+    "text": "Responda: El nivel de Técnico en materiales peligrosos del Sistema de comando de accidentes, efectúa contención, cierre de válvulas y taponamiento?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 77,
+    "page": 14,
+    "text": "Seleccione: El nivel del Sistema de comando de accidentes, que efectúa contención, cierre de válvulas y taponamiento es?",
+    "options": [
+      "Comandante",
+      "Advertencia",
+      "Técnico de materiales peligrosos",
+      "Operaciones"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 78,
+    "page": 15,
+    "text": "Responda: El nivel de Comandante de incidentes por materiales peligrosos del Sistema de comando de accidentes, tiene la capacidad de usar los trajes de protección especial, aparatos de medición y de detección de contaminantes?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 79,
+    "page": 15,
+    "text": "Seleccione: El nivel del Sistema de comando de accidentes, que tiene la capacidad de usar los trajes de protección especial, aparatos de medición y de detección de contaminantes es?",
+    "options": [
+      "Advertencia",
+      "Operaciones",
+      "Técnico de materiales peligrosos",
+      "Comandante"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 80,
+    "page": 15,
+    "text": "Seleccione: El nivel de Técnico en materiales peligrosos del Sistema de comando de accidentes, asume la responsabilidad de conducir a los técnicos en las operaciones específicas para controla el incidente?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 81,
+    "page": 15,
+    "text": "Seleccione: El nivel del Sistema de comando de accidentes, que estima las consecuencias potenciales del incidente, es?",
+    "options": [
+      "Advertencia",
+      "Tecnico de materiales peligrosos",
+      "Operaciones",
+      "Comandante"
+    ],
+    "correct": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 82,
+    "page": 15,
+    "text": "Responda: El nivel de Comandante de incidentes por materiales peligrosos del Sistema de comando de accidentes, estima las consecuencias potenciales del incidente?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 83,
+    "page": 15,
+    "text": "Seleccione: El nivel del Sistema de comando de accidentes, que vela por la seguridad del personal a su cargo y de la operación en general es?",
+    "options": [
+      "Técnico de materiales peligrosos",
+      "Operaciones",
+      "Comandante",
+      "Advertencia"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 84,
+    "page": 16,
+    "text": "Seleccione: El nivel de Técnico en materiales peligrosos del Sistema de comando de accidentes, vela por la seguridad del personal a su cargo y de la operación en general?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 85,
+    "page": 16,
+    "text": "Seleccione: El nivel de Sistema de comando de accidentes, que debe tener sólidos conocimientos del nivel de Advertencia, del nivel Operacional y de planificación, organización y dirección es?",
+    "options": [
+      "Técnico de materiales peligrosos",
+      "Comandante",
+      "Advertencia",
+      "Operaciones"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 86,
+    "page": 16,
+    "text": "Seleccione: El nivel de Comandante de incidentes por materiales peligrosos del Sistema de comando de accidentes, debe tener sólidos conocimientos del nivel de Advertencia, del nivel Operacional y de planificación, organización y dirección?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 87,
+    "page": 16,
+    "text": "Seleccione: Se considera como la zona de probable contaminación en un incidente/accidente con materiales peligrosos?",
+    "options": [
+      "Zona fría",
+      "Zona tibia",
+      "Zona caliente"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 88,
+    "page": 16,
+    "text": "Responda: La zona caliente en un incidente/accidente con materiales peligrosos es la zona de probable contaminación?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 89,
+    "page": 16,
+    "text": "Seleccione: Se considera como la zona que está contigua al lugar del incidente/accidente con materiales peligrosos?",
+    "options": [
+      "Zona caliente",
+      "Zona fría",
+      "Zona tibia"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 90,
+    "page": 17,
+    "text": "Seleccione: La zona caliente es el área contigua al lugar de incidente?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 91,
+    "page": 17,
+    "text": "Seleccione: Se considera como la zona que está alrededor de un incidente/accidente con materiales peligrosos?",
+    "options": [
+      "Zona tibia",
+      "Zona caliente",
+      "Zona fría"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 92,
+    "page": 17,
+    "text": "Responda: La zona caliente es la zona alrededor de un incidente?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 93,
+    "page": 17,
+    "text": "Seleccione: El personal de descontaminación en que zona de un incidente/accidente con materiales peligrosos se encuentra?",
+    "options": [
+      "Zona fría",
+      "Zona tibia",
+      "Zona caliente"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 94,
+    "page": 17,
+    "text": "Responda: El personal de descontaminación puede ingresar a la zona caliente de un incidente/accidente con materiales peligrosos?",
+    "options": [
+      "Flaso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 95,
+    "page": 17,
+    "text": "Seleccione: El personal de mando y de operaciones en que zona de un incidente/accidente con materiales peligrosos se encuentra?",
+    "options": [
+      "Zona fría",
+      "Zona caliente",
+      "Zona tibia"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 96,
+    "page": 18,
+    "text": "Responda: El personal de mando y de operaciones se encuentra en la zona caliente en un incidente/accidente con materiales peligrosos?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 97,
+    "page": 18,
+    "text": "Seleccione: Se considera como la zona distinada para los técnicos de materiales peligrosos ante un incidente/accidente con materiales peligrosos?",
+    "options": [
+      "Zona tibia",
+      "Zona fría",
+      "Zona caliente"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 98,
+    "page": 18,
+    "text": "Respnda: La zona tibia es el área destinada para los respondedores en un incidente/accidente con materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 99,
+    "page": 18,
+    "text": "Seleccione: La zona tibia tiene puntos fijos de entrada y salida en un indicente/accidente con materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [],
+    "images": []
+  },
+  {
+    "id": 100,
+    "page": 18,
+    "text": "Responda: El área alrededor y contigua del incidente/accidente con materiales peligrosos forman la zona _______________?",
+    "options": [
+      "Zona caliente",
+      "Zona tibia",
+      "Zona fría"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 101,
+    "page": 18,
+    "text": "Responda: El área alrededor y contigua del incidente/accidente con materiales peligrosos forman la zona tibia?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 102,
+    "page": 18,
+    "text": "Seleccione: Es la zona que constituye parte del área restringida en un incidente/accidente con materiales peligrosos?",
+    "options": [
+      "Zona tibia",
+      "Zona caliente",
+      "Zona fría"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 103,
+    "page": 19,
+    "text": "Responda: La zona tibia no constituye parte del área restringida en un incidente/accidente con materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 104,
+    "page": 19,
+    "text": "Seleccione: Se considera como una zona con acceso limitado en un incidente/accidente con materiales peligrosos?",
+    "options": [
+      "Zona caliente",
+      "Zona tibia"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 105,
+    "page": 19,
+    "text": "Responda: La zona tibia en un incidente/accidente con materiales peligrosos no constituye parte del área restringida?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 106,
+    "page": 19,
+    "text": "Responda: En la zona tibia de un incidente/accidente con materiales peligrosos trabaja el personal de mando y operaciones?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 107,
+    "page": 19,
+    "text": "Seleccione: Es la zona de un incidente/accidente con materiales peligrosos en la que trabaja el personal de mando y operaciones?",
+    "options": [
+      "Zona fría",
+      "Zona caliente",
+      "Zona tibia"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 108,
+    "page": 19,
+    "text": "Seleccione: Es la zona de un incidente/accidente con materiales peligrosos que sirve como área de descanso para el personal?",
+    "options": [
+      "Zona fría",
+      "Zona tibia",
+      "Zona caliente"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 109,
+    "page": 19,
+    "text": "Responda: En la zona tibia de un incidente/accidente con materiales peligrosos es el área destinada para el descanso es la zona tibia?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 110,
+    "page": 20,
+    "text": "Responda: La zona fría es el área destinada para descansar y mantener todo el equipo que se podría usar en un accidente/incidente con materiales peligrosos?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 111,
+    "page": 20,
+    "text": "Seleccione: Es la zona de un incidente/accidente con materiales peligrosos donde se establece o se restringe el acceso?",
+    "options": [
+      "Zona tibia",
+      "Zona fría",
+      "Zona caliente"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 112,
+    "page": 20,
+    "text": "Responda: La zona fría en un incidente/accidente con materiales peligrosos es un área de acceso ilimitado para todo el mundo?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 113,
+    "page": 20,
+    "text": "Seleccione: El personal de descontaminación puede salir a la zona fría en un incidente/accidente con materiales peligrosos?",
+    "options": [
+      "Si",
+      "No"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 114,
+    "page": 20,
+    "text": "Responda: La zona fría en un incidente/accidente con materiales peligrosos es considerada como la zona de apoyo para las zonas caliente y tibia?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 115,
+    "page": 20,
+    "text": "Seleccione: Los respondedores ante un incidente/accidente con materiales peligrosos trabajan en la zona fría?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 116,
+    "page": 20,
+    "text": "Responda: La presencia de fuego es un dato inicial que se debe tomar en caso de un accidente con materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 117,
+    "page": 21,
+    "text": "Responda: En caso de accidente con materiales peligrosos, el número de víctimas no es un dato inicial para el control?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 118,
+    "page": 21,
+    "text": "Responda: El lugar y la hora del accidente son datos iniciales para el control?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 119,
+    "page": 21,
+    "text": "Respuesta: El desprendimiento de un olor extraño es un dato inicial en caso de accidente con materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 120,
+    "page": 21,
+    "text": "Respuesta: El desprendimiento de un olor extraño no es un dato inicial en caso de accidente con materiales peligrosos?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 121,
+    "page": 21,
+    "text": "Responda: En caso de accidente con materiales peligrosos, el número de víctimas es un dato inicial para el control?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 122,
+    "page": 21,
+    "text": "Responda: La dirección del viento no es un dato inicial en caso de un accidente con materiales peligrosos?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 123,
+    "page": 21,
+    "text": "Responda: En caso de un accidente con materiales peligrosos las condiciones climatológicas no son datos iniciales?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 124,
+    "page": 21,
+    "text": "Responda: En caso de un accidente con materiales peligrosos las condiciones climatológicas son datos iniciales",
+    "options": [
+      "Verdadero",
+      "Flaso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 125,
+    "page": 22,
+    "text": "Seleccione: Como acción inicial en caso de accidente, Usted debe aproximarse al lugar de los hechos a una distancia de _________?",
+    "options": [
+      "150 metros",
+      "15 metros",
+      "1,50 metros"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 126,
+    "page": 22,
+    "text": "Seleccione: Como acción inicial en caso de accidente, Usted debe aproximarse al lugar de los hechos a una distancia de 150 metros?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 127,
+    "page": 22,
+    "text": "Seleccione: Como acción inicial en caso de accidente, Usted debe aproximarse al lugar de los hechos a una distancia de 15 metros?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 128,
+    "page": 22,
+    "text": "Responda: En un accidente con materiales peligrosos, como acción inicial se considera el contacto con personas que conozcan el lugar?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 129,
+    "page": 22,
+    "text": "Responda: En un accidente con materiales peligrosos, como acción inicial no se considera el contacto con personas que conozcan el lugar?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 130,
+    "page": 22,
+    "text": "Responda: La notificación a periodistas es una acción inicial en caso de un accidente con materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 131,
+    "page": 22,
+    "text": "Responda: Una acción inicial en caso de accidente con materiales peligrosos es el establecimiento del perímetro de seguridad?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 132,
+    "page": 23,
+    "text": "Responda: La notificación a autoridades es parte de las acciones iniciales en caso de accidente con materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 133,
+    "page": 23,
+    "text": "Responda: Las acciones de reconocimiento o identificación no son parte de las acciones iniciales en un accidente con materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 134,
+    "page": 23,
+    "text": "Responda: Las acciones de reconocimiento o identificación son parte de las acciones iniciales en un accidente con materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 135,
+    "page": 23,
+    "text": "Responda: El número ONU se muestra en un panel naranja ?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 136,
+    "page": 23,
+    "text": "Responda: El número ONU se muestra en un panel rojo?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 137,
+    "page": 23,
+    "text": "Responda: El número ONU en que partes del vehículo que transporta materiales peligrosos debe colocarse?",
+    "options": [
+      "Lado izquierdo del vehículo",
+      "Lado derecho del vehículo",
+      "Extremo delantero del vehículo",
+      "Extremo posterior del vehículo",
+      "Todas las demás"
+    ],
+    "correct": [
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 138,
+    "page": 23,
+    "text": "Responda: El número ONU se coloca en los extremos y los lados del vehículo que transporte materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 139,
+    "page": 24,
+    "text": "Seleccione: El número de dígitos del número de la ONU es de?",
+    "options": [
+      "2 números",
+      "4 números",
+      "6 números"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 140,
+    "page": 24,
+    "text": "Responda: El número de dígitos del número de la ONU es 5 ?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 141,
+    "page": 24,
+    "text": "Seleccione: El número ONU en un autotanque que transporta materiales peligrosos se coloca solo en un extremo del vehículo?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 142,
+    "page": 24,
+    "text": "Responda: El numero ONU se muestra tambien en un cartel en forma de diamante?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 143,
+    "page": 24,
+    "text": "Responda: Es correcta la presentación del numero ONU en la placa DOT?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-24_1.jpg"
+    ]
+  },
+  {
+    "id": 144,
+    "page": 24,
+    "text": "Responda: La Guía de Respuesta en caso de Emergencas (GRE), se actualiza cada 4 años?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-25_1.png"
+    ]
+  },
+  {
+    "id": 145,
+    "page": 25,
+    "text": "Responda: La Guía de Respuesta en caso de Emergencias, sirve para ser utilizada por bomberos, policías y otros servicios de emergencia quienes pueden ser los primeros en llegar al lugar de un incidente en el transporte de materiales peligrosos?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-25_2.png"
+    ]
+  },
+  {
+    "id": 146,
+    "page": 25,
+    "text": "Responda: La Guía de Respuesta en caso de Emergencia es una guía para asistir a los primeros en respuesta, permite: Identificar los peligros específicos o genéricos de los materiales involucrados en el incidente en el transporte de materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-25_3.png"
+    ]
+  },
+  {
+    "id": 147,
+    "page": 25,
+    "text": "Responda: La Guía de Respuesta en caso de Emergencia es una guía para asistir a los primeros en respuesta, permite: Protegerse a sí mismo y al público en general durante la fase inicial del incidente con materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-25_4.png"
+    ]
+  },
+  {
+    "id": 148,
+    "page": 26,
+    "text": "Responda: En las páginas azules de la Guía de Respuesta en caso de Emergencias (GRE) se busca por el nombre del material el número de Guía?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 149,
+    "page": 26,
+    "text": "Responda: En las páginas amarillas de la Guía de Respuesta en caso de Emergencias (GRE) se busca por el nombre del material el número de Guía?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 150,
+    "page": 26,
+    "text": "Responda: En las páginas azules de la Guía de Respuesta en caso de Emergencias (GRE) se busca por el número ONU del material el número de Guía?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 151,
+    "page": 26,
+    "text": "Responda: En las páginas amarillo de la Guía de Respuesta en caso de Emergencias (GRE) se busca por el número ONU del material el número de Guía?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 152,
+    "page": 26,
+    "text": "Seleccione: En qué color de páginas de la Guía de Respuesta en caso de Emergencia se busca el número de guía por el nombre del material peligroso?",
+    "options": [
+      "Páginas Amarillas",
+      "Páginas Azules",
+      "Páginas Naranjas",
+      "Páginas Verdes"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 153,
+    "page": 26,
+    "text": "Seleccione: En qué color de páginas de la Guía de Respuesta en caso de Emergencia se busca el número de guía por el número ONU?",
+    "options": [
+      "Páginas Amarillas",
+      "Páginas Azules",
+      "Páginas Naranjas",
+      "Páginas Verdes"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 154,
+    "page": 26,
+    "text": "Responda: El Sistema Globalmente Armonizado es una directriz internacional publicada por Organización de las Naciones Unidas (ONU)?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 155,
+    "page": 27,
+    "text": "Responsa: Los productos químicos peligrosos se clasifican en 9 clases?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 156,
+    "page": 27,
+    "text": "Seleccione: La clase 1 sobre la clasificación de los productos químicos peligrosos corresponde a: _________",
+    "options": [
+      "Explosivos",
+      "Gases",
+      "Productos líquidos inflamables",
+      "Sólidos inflamables"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 157,
+    "page": 27,
+    "text": "Seleccione: La clase 2 sobre la clasificación de los productos químicos peligrosos corresponde a: _________",
+    "options": [
+      "Explosivos",
+      "Gases",
+      "Material corrosivo",
+      "Productos líquidos inflamables"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 158,
+    "page": 27,
+    "text": "Seleccione: La clase 3 sobre la clasificación de los productos químicos peligrosos corresponde a: _________",
+    "options": [
+      "Explosivos",
+      "Gases",
+      "Productos líquidos inflamables",
+      "Sólidos inflamables"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 159,
+    "page": 27,
+    "text": "Seleccione: La clase 4 sobre la clasificación de los productos químicos peligrosos corresponde a: _________",
+    "options": [
+      "Gases",
+      "Explosivos",
+      "Sólidos inflamables",
+      "Material radioactivo"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 160,
+    "page": 28,
+    "text": "Seleccione: La clase 5 sobre la clasificación de los productos químicos peligrosos corresponde a: _________",
+    "options": [
+      "Oxidantes y peróxidos orgánicos",
+      "Explosivos",
+      "Gases",
+      "Material corrosivo"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 161,
+    "page": 28,
+    "text": "Seleccione: La clase 6 sobre la clasificación de los productos químicos peligrosos corresponde a: _________",
+    "options": [
+      "Material venenoso - infeccioso",
+      "Explosivos",
+      "Material corrosivo",
+      "Gases"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 162,
+    "page": 28,
+    "text": "Seleccione: La clase 7 sobre la clasificación de los productos químicos peligrosos corresponde a: _________",
+    "options": [
+      "Material Corrosivo",
+      "Oxidantes y peróxidos orgánicos",
+      "Material Radioactivo",
+      "Material Peligroso Misceláneo"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 163,
+    "page": 28,
+    "text": "Seleccione: La clase 8 sobre la clasificación de los productos químicos peligrosos corresponde a: _________",
+    "options": [
+      "Material radioactivo",
+      "Material Venenoso-infeccioso",
+      "Explosivos",
+      "Material corrosivo"
+    ],
+    "correct": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 164,
+    "page": 28,
+    "text": "Seleccione: La clase 9 sobre la clasificación de los productos químicos peligrosos corresponde a: _________",
+    "options": [
+      "Material peligroso Misceláneo",
+      "Explosivo",
+      "Material Corrosivo",
+      "Oxidantes y peróxidos orgánicos"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 165,
+    "page": 29,
+    "text": "Seleccione: Las placas DOT son señales de caracter informativo, basadas en la clasificación de materiales peligrosos segun la Organización de las Naciones Unidas(ONU)?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 166,
+    "page": 29,
+    "text": "Responda: Una placa DOT contiene número de_______________ materiales peligrosos",
+    "options": [
+      "Riesgo",
+      "Registro"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 167,
+    "page": 29,
+    "text": "Responda: El número ONU es una característica de la placa DOT?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 168,
+    "page": 29,
+    "text": "Responda: El pictograma es una característica de la placa DOT?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 169,
+    "page": 29,
+    "text": "Selecciones: Una característica de la placa DOT es el color de fondo especifico?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 170,
+    "page": 29,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Miscelaneo",
+      "Biológico infeccioso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-29_1.png"
+    ]
+  },
+  {
+    "id": 171,
+    "page": 29,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Líquidos inflamables",
+      "Sólidos inflamables"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-30_1.png"
+    ]
+  },
+  {
+    "id": 172,
+    "page": 30,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Biológico - infeccioso",
+      "Material radioactivo"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-30_2.jpg"
+    ]
+  },
+  {
+    "id": 173,
+    "page": 30,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Explosivos",
+      "Oxidantes y Peróxidos orgánicos"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-30_3.png"
+    ]
+  },
+  {
+    "id": 174,
+    "page": 30,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Sólidos inflamables",
+      "Líquido inflamable",
+      "Gas inflamable"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-30_4.png"
+    ]
+  },
+  {
+    "id": 175,
+    "page": 30,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Líquido inflamable",
+      "Sólido inflamable",
+      "Gas inflamable"
+    ],
+    "correct": [
+      2
+    ],
+    "images": [
+      "visual-31_1.png"
+    ]
+  },
+  {
+    "id": 176,
+    "page": 31,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Sólido inflamable",
+      "Gas inflamable",
+      "Líquido inflamable"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-31_2.png"
+    ]
+  },
+  {
+    "id": 177,
+    "page": 31,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Sólido inflamable",
+      "Líquido inflamable",
+      "Gas inflamable"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-31_3.png"
+    ]
+  },
+  {
+    "id": 178,
+    "page": 31,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Corrosivo",
+      "Biológico infeccioso",
+      "Miscelaneos"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-31_4.png"
+    ]
+  },
+  {
+    "id": 179,
+    "page": 31,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Material tóxico",
+      "Gases tóxicos"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-32_1.png"
+    ]
+  },
+  {
+    "id": 180,
+    "page": 32,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Gases tóxicos",
+      "Materiales tóxicos"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-32_2.png"
+    ]
+  },
+  {
+    "id": 181,
+    "page": 32,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Materiale tóxicos",
+      "Biológico infeccioso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-32_3.png"
+    ]
+  },
+  {
+    "id": 182,
+    "page": 32,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Oxidantes",
+      "Sólidos inflamables"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-32_4.png"
+    ]
+  },
+  {
+    "id": 183,
+    "page": 32,
+    "text": "Seleccione: La Placa DOT corresponde a:________________",
+    "options": [
+      "Peróxidos orgánicos",
+      "Solidos inflamables"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-33_1.jpg"
+    ]
+  },
+  {
+    "id": 184,
+    "page": 33,
+    "text": "Responda: El Diamante NFPA es utilizado para comunicar los peligros de los materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 185,
+    "page": 33,
+    "text": "Seleccione: De acuerdo a la imagen seleccione la clasificación de riesgos que corresponda del diamante de la norma NFPA",
+    "options": [
+      "Riesgo de inflamabilidad",
+      "Riesgo por reactividad",
+      "Peligrosos específico",
+      "Peligro para la salud"
+    ],
+    "correct": [
+      3
+    ],
+    "images": [
+      "visual-33_2.png"
+    ]
+  },
+  {
+    "id": 186,
+    "page": 33,
+    "text": "Seleccione: De acuerdo a la imagen seleccione la clasificación de riesgos que corresponda del diamante de la norma NFPA",
+    "options": [
+      "Peligro para la salud",
+      "Riesgo de inflamabilidad",
+      "Riesgo por reactividad",
+      "Peligro específico"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-33_3.png"
+    ]
+  },
+  {
+    "id": 187,
+    "page": 33,
+    "text": "Seleccione: De acuerdo a la imagen seleccione la clasificación de riesgos que corresponda del diamante de la norma NFPA",
+    "options": [
+      "Peligro para la salud",
+      "Riesgo de inflamabilidad",
+      "Riesgo por reactividad",
+      "Peligro específico"
+    ],
+    "correct": [
+      2
+    ],
+    "images": [
+      "visual-34_1.png"
+    ]
+  },
+  {
+    "id": 188,
+    "page": 34,
+    "text": "Seleccione: De acuerdo a la imagen seleccione la clasificación de riesgos que corresponda del diamante de la norma NFPA",
+    "options": [
+      "Peligro para la salud",
+      "Riego de inflamabilidad",
+      "Riesgo por reactividad",
+      "Peligro específico"
+    ],
+    "correct": [
+      3
+    ],
+    "images": [
+      "visual-34_2.png"
+    ]
+  },
+  {
+    "id": 189,
+    "page": 34,
+    "text": "Responda: El Diamante NFPA Es importante para ayudar a los cuerpos de Bomberos y emergencias a identificar los peligros a los que se enfrentan a la hora de atender una emergencia con la sustancia?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-34_3.png"
+    ]
+  },
+  {
+    "id": 190,
+    "page": 34,
+    "text": "Seleccione: De acuerdo a la imagen el diamante NFPA comunica que no existe riego de inflamabilidad?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-34_4.jpg"
+    ]
+  },
+  {
+    "id": 191,
+    "page": 34,
+    "text": "Seleccione: De acuerdo a la imagen el diamante NFPA comunica que no debe mezclarse con agua?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-35_1.png"
+    ]
+  },
+  {
+    "id": 192,
+    "page": 35,
+    "text": "Seleccione: De acuerdo a la imagen, el diamante NFPA comunica un alto riesgo de reactividad?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-35_2.jpg"
+    ]
+  },
+  {
+    "id": 193,
+    "page": 35,
+    "text": "Seleccione: De acuerdo a la imagen el diamante NFPA comunica un peligro para la salud?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": [
+      "visual-35_3.jpg"
+    ]
+  },
+  {
+    "id": 194,
+    "page": 35,
+    "text": "Responda: En el Diamante NFPA los riesgos se expresan ____________",
+    "options": [
+      "0 al 4",
+      "0 al 6",
+      "1 al 4",
+      "1 al 6"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 195,
+    "page": 35,
+    "text": "Seleccione: El número 0 en el Diamante NFPA demuestra que el material peligroso no tiene peligro o riesgo?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 196,
+    "page": 36,
+    "text": "Seleccione: El número 4 en el Diamante NFPA expresa peligro o riesgo máximo?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 197,
+    "page": 36,
+    "text": "Seleccione la respuesta correcta. La línea de descontaminación:",
+    "options": [
+      "Las estaciones se encuentran formando una línea",
+      "Cuenta con una serie de estaciones especiales",
+      "Cuenta con estaciones especiales que se disponen formando una línea",
+      "Ninguna de las demás"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 198,
+    "page": 36,
+    "text": "Seleccione la(s) respuesta(s) correcta(s). Antes de ingresar a un área limpia, el personal debe pasar primero por:",
+    "options": [
+      "Área de carga de desechos peligrosos",
+      "Área de descontaminación",
+      "Ninguna de las demás"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 199,
+    "page": 36,
+    "text": "Seleccione la respuesta correcta. El proceso de descontaminación se trata de:",
+    "options": [
+      "Neutralizar los contaminantes por medios químicos",
+      "Manipular contaminantes del equipo de trabajo",
+      "Ninguna de las demás"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 200,
+    "page": 36,
+    "text": "El Equipo de Protección Personal (EPP) evita accidentes:",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 201,
+    "page": 36,
+    "text": "El Equipo de Protección Personal protege al trabajador ante sustancias químicas?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 202,
+    "page": 36,
+    "text": "El Equipod de Protección Personal es de uso individual?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 203,
+    "page": 37,
+    "text": "Los Equipos de Protección Personal se clasifican en niveles que se identifican con números?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 204,
+    "page": 37,
+    "text": "El Equipo de Protección Personal no evita accidentes?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 205,
+    "page": 37,
+    "text": "El Equipo de Protección Personal de nivel A tiene equipo de respiración autónoma?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 206,
+    "page": 37,
+    "text": "El traje del Equipo de Protección Personal de nivel D ofrece protección química?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 207,
+    "page": 37,
+    "text": "Un traje del Equipo de Protección Personal de nivel B se caracteriza por ser hermético?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 208,
+    "page": 37,
+    "text": "Un traje del Equipo de Protección Personal de nivel A es de máxima protección contra gases y vapores?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 209,
+    "page": 37,
+    "text": "La exposición se refiere a como ingresa las sustancias tóxicas en el orgnismo?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 210,
+    "page": 37,
+    "text": "La vía de exposición inadvertida en la mayoría de las instoxicaciones es?",
+    "options": [
+      "Vía Respiratoria",
+      "Vía Digestiva",
+      "Ninguna de las demás"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 211,
+    "page": 38,
+    "text": "La exposición a una sustancia química afecta por igual a todas las personas?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 212,
+    "page": 38,
+    "text": "La exposición a una sustancia química no afecta por igual a todas las personas?",
+    "options": [
+      "Verdaero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 213,
+    "page": 38,
+    "text": "Es la vía de exposición que más afecta a la mayoría de los trabajadores?",
+    "options": [
+      "Dérmica",
+      "Digestiva",
+      "Respiratoria"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 214,
+    "page": 38,
+    "text": "Es la vía de exposición considerada como la vía de ingreso principal de los contaminantes?",
+    "options": [
+      "Respiratoria",
+      "Dérmica",
+      "Digestiva"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 215,
+    "page": 38,
+    "text": "Es la vía de exposición más común?",
+    "options": [
+      "Absorción mucosa",
+      "Digestiva",
+      "Parenteral"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 216,
+    "page": 38,
+    "text": "Es la vía de exposición donde ingresa el contaminante a través de heridas abiertas?",
+    "options": [
+      "Vía de absorción mucosa",
+      "Parenteral"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 217,
+    "page": 39,
+    "text": "El vómito es considerado como un signo de intoxicación?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 218,
+    "page": 39,
+    "text": "La Diarrea es considerado como un signo de intoxicación?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 219,
+    "page": 39,
+    "text": "Perder el apetito es considerado como un signo de intoxicación?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 220,
+    "page": 39,
+    "text": "El dolor abdominal es considerado como un signo de intoxicación?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 221,
+    "page": 39,
+    "text": "La náusea es considerado como un signo de intoxicación?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 222,
+    "page": 39,
+    "text": "Los efectos locales, se limitan a la parte del cuerpo que esta en conctacto con la sustancia química?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 223,
+    "page": 39,
+    "text": "Los efectos de las sustacias químicas que limitan a la parte del cuerpo que esta en conctacto con ellas se conoce como?",
+    "options": [
+      "Efectos locales",
+      "Efectos sistemáticos"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 224,
+    "page": 39,
+    "text": "Los efectos de las sustancias químicas que causa lesiones en órganos como cerebro y nervios se conoce como?",
+    "options": [
+      "Efectos locales",
+      "Efectos Generales o sistémicos",
+      "Ninguna de las demás"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 225,
+    "page": 40,
+    "text": "Los órganos más afectados por efectos generales o sistémicos se conoce como?",
+    "options": [
+      "Órganos diana",
+      "Órganos blandos",
+      "Ninguna de las demás"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 226,
+    "page": 40,
+    "text": "Cuales de las siguientes respuestas son conocidos como efectos de las sustancias químicas?",
+    "options": [
+      "Efectos locales",
+      "Efectos severos",
+      "Ninguno de los demás"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 227,
+    "page": 40,
+    "text": "Los efectos locales y generales o sistémicos son efectos de las sustancias químicas?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 228,
+    "page": 40,
+    "text": "Seleccione cual de las siguientes respuestas es considerado como un efecto de las sustancias químicas:",
+    "options": [
+      "Agudo",
+      "Crónico",
+      "Ninguna de las demás"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 229,
+    "page": 40,
+    "text": "El tipo de exposición aguda durante que periodo de tiempo se da?",
+    "options": [
+      "Menor a 24 horas",
+      "Mayor a 24 horas"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 230,
+    "page": 40,
+    "text": "El tipo de exposición aguda durante es medido en?",
+    "options": [
+      "Segundos, minutos u horas",
+      "Horas, semanes y meses"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 231,
+    "page": 40,
+    "text": "El tipo de exposición que tienen ocurrencia en menos de 24 horas es?",
+    "options": [
+      "Agudo",
+      "Crónico",
+      "Ninguna de las demás"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 232,
+    "page": 41,
+    "text": "El tipo de exposición que tienen ocurrencia en meses e incluso en algunos casos años es?",
+    "options": [
+      "Agudo",
+      "Crónico",
+      "Ninguna de las demás"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 233,
+    "page": 41,
+    "text": "Las quemaduras son considerados como un ejemplo de tipo de exposición agudo?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 234,
+    "page": 41,
+    "text": "Selecciones un ejemplo de tipo de exposición aguda?",
+    "options": [
+      "Irritación de ojos, nariz y garganta",
+      "Dermatitis"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 235,
+    "page": 41,
+    "text": "Las nauseas, vómito o mareos son ejemplos del tipo de exposición?",
+    "options": [
+      "Aguda",
+      "Crónica"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 236,
+    "page": 41,
+    "text": "El dolor de cabeza es un ejemplo del tipo de exposición crónica?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 237,
+    "page": 41,
+    "text": "Las lesiones en el sistema nervioso central son del tipo de exposición aguda?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 238,
+    "page": 41,
+    "text": "Las lesiones en riñon son del tipo de exposición crónica?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 239,
+    "page": 42,
+    "text": "Las lesiones en pulmones (Dificultad respiratoria), son consideradas del tipo de exposición crónica?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 240,
+    "page": 42,
+    "text": "Los daños en la reproducción son un ejemplo del tipo de exposición aguda?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 241,
+    "page": 42,
+    "text": "Las lesiones en hígado son ejemplos de que tipo de exposición?",
+    "options": [
+      "Crónica",
+      "Aguda",
+      "Respiratoria"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 242,
+    "page": 42,
+    "text": "Internacionalmente el Equipo de Protección Personal se clasifica por niveles identificados con letras que van desde el nivel A hasta el Nivel D?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 243,
+    "page": 42,
+    "text": "El Equipo de Protección Personal constituye uno de los conceptos más básicos en cuanto a la seguridad en el lugar de trabajo?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 244,
+    "page": 42,
+    "text": "Los Equipo de Protección Personal son elementos de uso individual?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 245,
+    "page": 42,
+    "text": "Internacionalmente el Equipo de Protección Personal se clasifica por niveles identificados con letras que van desde el nivel A hasta el Nivel E?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 246,
+    "page": 43,
+    "text": "Al traje de nivel A del Equipo de Protección Personal se lo conoce como \"Encapsulado\"?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 247,
+    "page": 43,
+    "text": "El traje de nivel A del Equipo de Protección Personal se utiliza con el equipo de respiración autónoma?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 248,
+    "page": 43,
+    "text": "El traje de nivel A del Equipo de Protección Personal no se utiliza con el equipo de respiración autónoma?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 249,
+    "page": 43,
+    "text": "Al traje de nivel B del Equipo de Protección Personal se lo conoce para \"Salpicaduras?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 250,
+    "page": 43,
+    "text": "Al traje de nivel B del Equipo de Protección Personal son herméticos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 251,
+    "page": 43,
+    "text": "Al traje de nivel B del Equipo de Protección Personal no son herméticos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 252,
+    "page": 43,
+    "text": "Al traje de nivel C del Equipo de Protección Personal es empleado para \"Salpicaduras?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 253,
+    "page": 43,
+    "text": "Al traje de nivel C del Equipo de Protección Personal se utiliza con el equipo de respiración autónoma?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 254,
+    "page": 44,
+    "text": "El traje de nivel C del Equipo de Protección Personal es hermético?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 255,
+    "page": 44,
+    "text": "Al traje de nivel C del Equipo de Protección Personal no es hermético?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 256,
+    "page": 44,
+    "text": "Al traje de nivel B del Equipo de Protección Personal se lo utiliza en condiciones de buena ventilación?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 257,
+    "page": 44,
+    "text": "Al traje de nivel C del Equipo de Protección Personal se usa en condiciones de buena ventilación?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 258,
+    "page": 44,
+    "text": "Al traje de nivel D del Equipo de Protección Personal ofrece protección química?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 259,
+    "page": 44,
+    "text": "Al traje de nivel D del Equipo de Protección Personal no ofrece protección química?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 260,
+    "page": 44,
+    "text": "Al traje de nivel A del Equipo de Protección Personal es de uso más común en las empresas?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 261,
+    "page": 44,
+    "text": "Al traje de nivel B del Equipo de Protección Personal es de uso más común en las empresas?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 262,
+    "page": 45,
+    "text": "La descontaminación del del Equipo de Protección Personal tiene la finaldad de eliminar contaminantes del personal y del equipo para protegerse así mismo, a sus compañeros de trabajo, a su familia y la comunidad?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 263,
+    "page": 45,
+    "text": "La línea de descontaminación está hecha de una serie de estaciones especiales para reducir la contaminación?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 264,
+    "page": 45,
+    "text": "Todas las actividades de descontaminación están ubicadas en el corredor de reducción de la contaminación?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 265,
+    "page": 45,
+    "text": "Todas las actividades de descontaminación no están ubicadas en el corredor de reducción de la contaminación?",
+    "options": [
+      "Falso",
+      "Verdadero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 266,
+    "page": 45,
+    "text": "De acuerdo a la imagen es correcta la disposición de las zonas en un accidente con materiales peligrosos?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": [
+      "visual-45_1.jpg"
+    ]
+  },
+  {
+    "id": 267,
+    "page": 45,
+    "text": "En el caso de empleo de maquinaria como vehículos usados en procesos de descontaminación en accidente con materiales peligrosos estos tambien deben ser descontaminados?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 268,
+    "page": 45,
+    "text": "Los residuos generados de procesos de descontaminación en accidentes con materiales peligrosos estos deben ser entregados a?",
+    "options": [
+      "Recolectores de los vehículos deGestores ambientales",
+      "Recolectores del los vehículo del Basurero"
+    ],
+    "correct": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 269,
+    "page": 46,
+    "text": "Una sustancias químicas tóxica ingresa al organismo por?",
+    "options": [
+      "Vía de exposición",
+      "Vía de respiración"
+    ],
+    "correct": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 270,
+    "page": 46,
+    "text": "Un efecto agudo se caracteriza por:",
+    "options": [
+      "Estar expuesto a la sustancia por un periodo mayor a 24 horas",
+      "Ser la consecuencia a un accidente",
+      "Ser evidente en segundos, minutos u horas"
+    ],
+    "correct": [
+      2
+    ],
+    "images": []
+  }
+]
